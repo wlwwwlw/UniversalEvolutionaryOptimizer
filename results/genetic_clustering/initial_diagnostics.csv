@@ -1,0 +1,11 @@
+configuration,seed,initial_correct_partitions,best_from_initial_population,last_population_change
+A,11,2,True,3
+A,22,3,True,3
+A,33,1,True,3
+A,44,5,True,2
+A,55,3,True,3
+B,11,2,True,4
+B,22,3,True,2
+B,33,1,True,3
+B,44,5,True,2
+B,55,3,True,3
